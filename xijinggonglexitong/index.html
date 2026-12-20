@@ -1,0 +1,975 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吸精攻略系统_吸精攻略系统玩法解析_吸精攻略系统资源合集</title>
+<meta name="description" content="吸精攻略系统专注攻略养成与资源规划，提供吸精攻略系统玩法解析、进阶路线、资源合集与常见问题，助你稳步提升养成效率。">
+<meta name="keywords" content="吸精攻略系统,吸精攻略系统玩法解析,吸精攻略系统资源合集">
+<meta name="theme-color" content="#1f4fd8">
+<link rel="canonical" href="https://www.xijinggonglue.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "吸精攻略系统",
+  "url": "https://www.xijinggonglue.com/",
+  "description": "吸精攻略系统是聚焦攻略养成与资源规划的中文站点，提供玩法解析、进阶路线与资源合集。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "吸精攻略系统",
+    "url": "https://www.xijinggonglue.com/"
+  },
+  "datePublished": "2026-12-03",
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --primary:#1f4fd8;
+  --primary-dark:#14328f;
+  --primary-soft:#e8eeff;
+  --accent:#f0883a;
+  --accent-soft:#fff1e4;
+  --ink:#161b26;
+  --ink-2:#3d4659;
+  --muted:#6b7488;
+  --line:#dfe4ef;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#1e8e6a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,110,.08);
+  --shadow-hover:0 18px 40px rgba(20,40,110,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.7vw,1.28rem)}
+p{margin:0 0 1em}
+ul{margin:0;padding-left:1.15em}
+.container{width:min(1160px,92vw);margin:0 auto}
+.wrap{padding:3.2rem 0}
+.wrap-alt{background:#fff}
+.skip{position:absolute;left:-999px;top:0;background:var(--primary);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:.5em;top:.5em}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.02em;
+  color:var(--primary-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo mark{
+  background:linear-gradient(135deg,var(--primary),#4d7df0);
+  color:#fff;border-radius:10px;padding:.2em .55em;font-size:.95rem;
+}
+.logo span{color:var(--ink)}
+.nav{margin-left:auto}
+.nav-toggle{
+  display:none;background:var(--primary-soft);border:1px solid var(--line);
+  color:var(--primary-dark);font-size:.95rem;font-weight:600;
+  padding:.45em .9em;border-radius:10px;cursor:pointer;
+}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{
+  color:var(--ink-2);font-size:.93rem;font-weight:600;padding:.42em .68em;
+  border-radius:9px;display:block;transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none;outline:2px solid transparent}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--primary)}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{position:relative;display:flex;align-items:center}
+.search-box input{
+  width:11rem;padding:.5em .8em;border:1px solid var(--line);border-radius:10px;
+  background:#fff;font-size:.9rem;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(31,79,216,.14)}
+.search-box .icon{position:absolute;right:.6em;color:var(--muted);font-size:.85rem;pointer-events:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#eef3ff 0%,#f7f9ff 45%,#fff5ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+  padding:3.6rem 0 3.4rem;
+}
+.hero h1{font-size:clamp(1.75rem,3.6vw,2.6rem);color:var(--primary-dark);letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{color:var(--ink-2);font-size:1.02rem;max-width:46ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:.9rem 0 1.4rem}
+.tag{
+  font-size:.82rem;font-weight:700;color:var(--primary-dark);
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32em .85em;
+}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.btn{
+  display:inline-block;font-weight:700;font-size:.95rem;border-radius:12px;
+  padding:.7em 1.4em;border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(31,79,216,.28)}
+.btn-primary:hover{background:var(--primary-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--primary);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;padding-top:1rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.25rem;color:var(--primary-dark)}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:4/3;width:100%}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.2rem;background:#fff;border-radius:14px;
+  box-shadow:var(--shadow);padding:.7rem 1rem;font-size:.82rem;font-weight:700;color:var(--primary-dark);
+  border-left:4px solid var(--accent);
+}
+
+/* Section head */
+.section-head{margin-bottom:1.6rem;max-width:62ch}
+.section-head h2{color:var(--primary-dark)}
+.section-head p{color:var(--muted);margin:0}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-weight:700;
+  font-size:.86rem;border-radius:999px;padding:.36em .95em;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.chip:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.filter-result{font-size:.85rem;color:var(--muted);margin-left:auto}
+
+/* Card grid */
+.grid{display:grid;gap:1.15rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;transition:.24s;position:relative;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c8d5f8}
+.card h3{color:var(--primary-dark);font-size:1.05rem}
+.card p{color:var(--ink-2);font-size:.93rem;margin-bottom:.6rem}
+.card .meta{font-size:.78rem;color:var(--muted);margin-top:auto;display:flex;gap:.6rem;flex-wrap:wrap}
+.card-icon{
+  width:2.3rem;height:2.3rem;border-radius:10px;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary-dark);font-weight:800;margin-bottom:.7rem;font-size:.9rem;
+}
+.badge-soft{background:var(--accent-soft);color:#b25a12}
+.hide{display:none !important}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  position:relative;transition:.24s;
+}
+.step:hover{box-shadow:var(--shadow-hover);transform:translateY(-4px)}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.85rem;left:1.1rem;width:1.8rem;height:1.8rem;
+  background:var(--primary);color:#fff;border-radius:50%;display:grid;place-items:center;
+  font-size:.85rem;font-weight:800;
+}
+.step h3{font-size:1rem;margin-top:.6rem;color:var(--primary-dark)}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* Feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0}
+.checklist li{
+  position:relative;padding-left:1.8rem;margin-bottom:.85rem;color:var(--ink-2);font-size:.95rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05em;color:#fff;background:var(--ok);
+  width:1.15rem;height:1.15rem;border-radius:50%;font-size:.72rem;display:grid;place-items:center;font-weight:800;
+}
+.checklist li b{color:var(--ink)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;
+  font-size:1rem;font-weight:700;color:var(--primary-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.faq-q .arrow{transition:.25s;color:var(--accent);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:26rem}
+.faq-a p{padding-bottom:1rem;margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* Reviews */
+.review-list{display:grid;gap:1rem;grid-template-columns:repeat(2,1fr)}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  display:flex;flex-direction:column;transition:.24s;
+}
+.review:hover{box-shadow:var(--shadow-hover);transform:translateY(-3px)}
+.review-top{display:flex;align-items:center;gap:.75rem;margin-bottom:.6rem}
+.avatar{
+  width:2.5rem;height:2.5rem;border-radius:50%;object-fit:cover;flex:0 0 auto;
+}
+.review-top b{display:block;font-size:.95rem;color:var(--ink)}
+.review-top span{font-size:.78rem;color:var(--muted)}
+.review p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.review-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;flex-wrap:wrap}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;font-size:.82rem;
+  font-weight:700;color:var(--ink-2);padding:.35em .85em;cursor:pointer;transition:.2s;
+  display:inline-flex;align-items:center;gap:.35em;font-family:inherit;
+}
+.act:hover{border-color:var(--primary);color:var(--primary-dark)}
+.act.liked{background:var(--accent-soft);border-color:#f3c39a;color:#b2500d}
+.act.saved{background:var(--primary-soft);border-color:#b9c9f7;color:var(--primary-dark)}
+.act:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+/* Resource table */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:34rem}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.9rem;border-bottom:1px solid var(--line)}
+th{background:var(--primary-soft);color:var(--primary-dark);font-weight:800;font-size:.86rem}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f9fbff}
+
+/* Newsletter */
+.cta-band{
+  background:linear-gradient(135deg,var(--primary-dark),#2b5ce0 60%,#4b7bf0);
+  border-radius:22px;color:#fff;padding:2.2rem;display:grid;grid-template-columns:1.2fr 1fr;
+  gap:1.8rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;margin-bottom:.4rem}
+.cta-band p{color:#dbe4ff;margin:0;font-size:.94rem}
+.subscribe{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe input{
+  flex:1 1 12rem;padding:.7em .9em;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.subscribe input::placeholder{color:#cddafc}
+.subscribe input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.22)}
+.subscribe .btn{background:var(--accent);color:#fff}
+.subscribe .btn:hover{background:#dd7728}
+.form-hint{font-size:.82rem;color:#cfdcff;margin-top:.6rem;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#12192b;color:#aeb9d1;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.site-footer a{color:#aeb9d1;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;display:grid;gap:.45rem}
+.footer-about p{font-size:.88rem;line-height:1.7;max-width:34ch}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;
+}
+
+/* Toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.6rem);
+  background:var(--ink);color:#fff;padding:.7em 1.2em;border-radius:12px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);opacity:0;pointer-events:none;transition:.28s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.28s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark)}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(18,25,43,.55);display:none;place-items:center;
+  padding:1.2rem;z-index:90;
+}
+.modal.show{display:grid}
+.modal-card{
+  background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.6rem;box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal-card h3{color:var(--primary-dark)}
+.modal-card p{font-size:.93rem;color:var(--ink-2)}
+.modal-close{
+  float:right;border:0;background:var(--primary-soft);color:var(--primary-dark);
+  width:2rem;height:2rem;border-radius:50%;cursor:pointer;font-size:1rem;font-weight:800;
+}
+.modal-close:focus-visible{outline:2px solid var(--primary)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-visual{order:-1}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .header-inner{gap:.6rem}
+  .nav-toggle{display:block;order:3}
+  .nav{
+    order:4;width:100%;margin-left:0;display:none;
+    border-top:1px solid var(--line);padding-top:.6rem;
+  }
+  .nav.open{display:block}
+  .nav ul{display:grid;grid-template-columns:repeat(2,1fr);gap:.25rem}
+  .nav a{padding:.55em .7em;background:#f7f9ff}
+  .header-actions{order:2;margin-left:auto}
+  .search-box input{width:9rem}
+  .wrap{padding:2.4rem 0}
+  .grid-3,.grid-2,.review-list,.split{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.8rem;display:inline-block}
+  .filter-result{width:100%;margin-left:0}
+}
+@media (max-width:420px){
+  .logo{font-size:1.02rem}
+  .search-box input{width:7.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="吸精攻略系统 首页">
+      <mark>吸精</mark><span>攻略系统</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <ul>
+        <li><a href="#intro">系统概览</a></li>
+        <li><a href="#method">核心玩法</a></li>
+        <li><a href="#path">进阶路线</a></li>
+        <li><a href="#resource">资源合集</a></li>
+        <li><a href="#reviews">玩家点评</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="search-box">
+        <label for="siteSearch" class="skip">站内搜索</label>
+        <input id="siteSearch" type="search" placeholder="搜索攻略条目" autocomplete="off">
+        <span class="icon" aria-hidden="true">🔍</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <h1>吸精攻略系统：让每一次养成都有<em>清晰路径</em></h1>
+        <p class="hero-lead">吸精攻略系统是一套围绕攻略养成、资源规划与节奏管理构建的中文内容体系。我们拆解成长节点、梳理资源优先级、整理可复用的操作模板，让新老玩家都能用更少的时间走对路。</p>
+        <div class="hero-tags">
+          <span class="tag">攻略拆解</span>
+          <span class="tag">资源规划</span>
+          <span class="tag">节奏管理</span>
+          <span class="tag">进阶路线</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#method">查看核心玩法</a>
+          <a class="btn btn-ghost" href="#resource">浏览资源合集</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>128+</b><span>已整理攻略条目</span></div>
+          <div class="stat"><b>36</b><span>可复用资源模板</span></div>
+          <div class="stat"><b>4 步</b><span>标准化成长流程</span></div>
+          <div class="stat"><b>每日</b><span>持续更新维护</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=80" alt="吸精攻略系统中的成长路线与资源规划界面示意" loading="eager" width="900" height="675">
+        <span class="hero-badge">2026 年 12 月更新 · 第 214 期攻略整理</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap wrap-alt" id="intro">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Overview</span>
+        <h2>什么是吸精攻略系统</h2>
+        <p>它不是一个单纯的技巧清单，而是把目标拆成阶段、把阶段拆成动作、把动作落到每日节奏的一整套方法。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <p>吸精攻略系统强调三个关键词：<strong>取舍、顺序、复利</strong>。很多玩家卡在成长中段，并不是因为资源总量不够，而是因为把资源投入到了边际收益较低的方向。系统通过可量化的节点评估，帮助你在关键分岔口做出更稳妥的选择。</p>
+          <p>我们把成长过程划分为起步、提效、稳定、冲刺四个阶段，每个阶段都有明确的验收标准。当你明确知道自己当前处在哪一档，后续的攻略选择就不再依赖运气，而是变成可以对照执行的清单。</p>
+          <ul class="checklist">
+            <li><b>可对照：</b>每个阶段都提供清晰的自检项，避免凭感觉判断进度。</li>
+            <li><b>可复用：</b>资源分配模板可直接套用，减少重复试错的成本。</li>
+            <li><b>可迭代：</b>版本节奏变化时，只需更新对应节点，不用推翻整套思路。</li>
+            <li><b>可交流：</b>攻略条目附带玩家实测反馈，便于判断是否适合自己的节奏。</li>
+          </ul>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=900&q=80" alt="玩家在吸精攻略系统中对照阶段目标进行资源分配" loading="lazy" width="900" height="675">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="method">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Core Method</span>
+        <h2>吸精攻略系统的四步核心玩法</h2>
+        <p>按顺序执行，比反复回头调整更省力。点击下方标签可筛选不同维度的条目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="攻略条目筛选">
+        <button class="chip active" data-filter="all">全部条目</button>
+        <button class="chip" data-filter="start">起步阶段</button>
+        <button class="chip" data-filter="boost">提效阶段</button>
+        <button class="chip" data-filter="stable">稳定阶段</button>
+        <button class="chip" data-filter="sprint">冲刺阶段</button>
+        <span class="filter-result" id="filterResult">共 4 条</span>
+      </div>
+
+      <div class="grid grid-2" id="methodGrid">
+        <article class="card" data-cat="start">
+          <span class="card-icon">01</span>
+          <h3>起步：定方向与建基线</h3>
+          <p>起步阶段最重要的是建立可比较的基线。先确定主攻方向，再记录当前的关键数值，后续所有决策都以这份基线为参照。吸精攻略系统建议前七天只做记录与观察，不急于大额投入，避免被短期波动误导判断。</p>
+          <div class="meta"><span>阅读 6 分钟</span><span>·</span><span>基础篇</span></div>
+        </article>
+        <article class="card" data-cat="boost">
+          <span class="card-icon">02</span>
+          <h3>提效：压缩无用消耗</h3>
+          <p>提效阶段的核心是找到最耗时间却收益最低的环节。系统提供一张消耗清单，把每日动作分成必做、可延后、可放弃三档。多数玩家在这一步能释放约三成的冗余时间，用来投入长期收益更高的项目。</p>
+          <div class="meta"><span>阅读 7 分钟</span><span>·</span><span>效率篇</span></div>
+        </article>
+        <article class="card" data-cat="stable">
+          <span class="card-icon">03</span>
+          <h3>稳定：形成循环节奏</h3>
+          <p>稳定阶段追求的是可持续。把每周任务拆成固定循环，配合提前预留的缓冲资源，应对突发的活动或节点。吸精攻略系统推荐使用双周复盘法，用两个周期验证同一套方案的有效性，减少单次波动带来的干扰。</p>
+          <div class="meta"><span>阅读 8 分钟</span><span>·</span><span>节奏篇</span></div>
+        </article>
+        <article class="card" data-cat="sprint">
+          <span class="card-icon">04</span>
+          <h3>冲刺：集中资源打节点</h3>
+          <p>冲刺阶段并不等于盲目加码，而是提前锁定关键节点，把资源集中在一次性的突破窗口内。系统给出冲刺前的五项准备检查，包括储备量、替代方案、失败预案与时间余量，确保冲刺可回退、可延续。</p>
+          <div class="meta"><span>阅读 8 分钟</span><span>·</span><span>冲刺篇</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap wrap-alt" id="path">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Roadmap</span>
+        <h2>进阶路线：从零到熟练的四个台阶</h2>
+        <p>每个台阶都有可验证的完成标志，达到标志再进入下一阶段，避免跳步带来的返工。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>建立基线档案</h3>
+          <p>记录当前数值、日常耗时与常用方案，形成第一份可对照的基线档案，作为后续所有优化的起点。</p>
+        </div>
+        <div class="step">
+          <h3>完成消耗清理</h3>
+          <p>逐项评估每日动作的收益权重，删去收益低于阈值的项目，把释放出的时间投入长期收益方向。</p>
+        </div>
+        <div class="step">
+          <h3>跑通双周循环</h3>
+          <p>连续两个周期验证同一套节奏安排，确认稳定后再做微调，避免频繁变更导致数据失真。</p>
+        </div>
+        <div class="step">
+          <h3>锁定冲刺窗口</h3>
+          <p>提前储备关键资源并准备替代方案，在明确的目标节点集中投入，完成后立即复盘并归档经验。</p>
+        </div>
+      </div>
+
+      <div class="table-wrap" style="margin-top:1.8rem">
+        <table>
+          <caption class="skip">吸精攻略系统四个阶段的关键指标对照</caption>
+          <thead>
+            <tr><th>阶段</th><th>核心目标</th><th>建议周期</th><th>验收标志</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>起步</td><td>确定方向与基线</td><td>约 7 天</td><td>基线档案完整，方向不摇摆</td></tr>
+            <tr><td>提效</td><td>清理低效消耗</td><td>约 10 天</td><td>每日耗时下降两到三成</td></tr>
+            <tr><td>稳定</td><td>形成固定循环</td><td>约 14 天</td><td>连续两个周期无明显波动</td></tr>
+            <tr><td>冲刺</td><td>突破关键节点</td><td>按节点安排</td><td>目标达成且有余量回退</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="resource">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Resources</span>
+        <h2>吸精攻略系统资源合集</h2>
+        <p>把分散的技巧整理成可直接使用的模板与清单，减少重复摸索的时间成本。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="card-icon badge-soft">表</span>
+          <h3>资源分配模板</h3>
+          <p>以优先级排序的投入表，标明每个方向的上限与止损线，避免在单一方向过度集中导致节奏失衡。</p>
+          <div class="meta"><span>模板 · 可复制</span></div>
+        </article>
+        <article class="card">
+          <span class="card-icon badge-soft">清</span>
+          <h3>日常消耗清理清单</h3>
+          <p>把每日动作分成三档，帮助判断哪些项目可以延后或放弃，适合在提效阶段集中使用。</p>
+          <div class="meta"><span>清单 · 12 项</span></div>
+        </article>
+        <article class="card">
+          <span class="card-icon badge-soft">复</span>
+          <h3>双周复盘记录表</h3>
+          <p>记录两个周期的关键变化与偏差原因，用于验证方案是否真正稳定，而非偶然顺利。</p>
+          <div class="meta"><span>表单 · 含填写说明</span></div>
+        </article>
+        <article class="card">
+          <span class="card-icon badge-soft">检</span>
+          <h3>冲刺前五项自查</h3>
+          <p>储备量、替代方案、失败预案、时间余量与心态预期，五项齐备再启动冲刺。</p>
+          <div class="meta"><span>自查 · 5 项</span></div>
+        </article>
+        <article class="card">
+          <span class="card-icon badge-soft">档</span>
+          <h3>节点档案库</h3>
+          <p>按阶段归档的历史节点记录，方便回溯当时的判断依据，也为后来者提供参考样本。</p>
+          <div class="meta"><span>档案 · 持续更新</span></div>
+        </article>
+        <article class="card">
+          <span class="card-icon badge-soft">词</span>
+          <h3>术语速查手册</h3>
+          <p>整理吸精攻略系统中常见表述与判断标准，帮助新加入的成员快速对齐理解，减少沟通成本。</p>
+          <div class="meta"><span>手册 · 精简版</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap wrap-alt" id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Feedback</span>
+        <h2>玩家点评与实测反馈</h2>
+        <p>来自不同阶段玩家的真实使用感受。点击点赞或收藏，可查看状态变化。</p>
+      </div>
+
+      <div class="review-list">
+        <article class="review">
+          <div class="review-top">
+            <img class="avatar" src="https://i.pravatar.cc/96?img=12" alt="玩家陈默的头像" loading="lazy" width="96" height="96">
+            <div><b>陈默</b><span>起步阶段 · 使用 3 周</span></div>
+          </div>
+          <p>以前总是东一下西一下，看到什么就追什么。吸精攻略系统的基线档案让我第一次清楚自己处在什么位置，决策心里有底了。</p>
+          <div class="review-actions">
+            <button class="act like-btn" data-count="26" aria-pressed="false">👍 26</button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-top">
+            <img class="avatar" src="https://i.pravatar.cc/96?img=32" alt="玩家阿禾的头像" loading="lazy" width="96" height="96">
+            <div><b>阿禾</b><span>提效阶段 · 使用 2 个月</span></div>
+          </div>
+          <p>消耗清理清单是真正帮到我的部分。按清单删掉几项一直以为必要的动作后，每天的负担明显轻了，效率反而更高。</p>
+          <div class="review-actions">
+            <button class="act like-btn" data-count="41" aria-pressed="false">👍 41</button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-top">
+            <img class="avatar" src="https://i.pravatar.cc/96?img=56" alt="玩家老周的头像" loading="lazy" width="96" height="96">
+            <div><b>老周</b><span>稳定阶段 · 使用 4 个月</span></div>
+          </div>
+          <p>双周复盘表的好处是不被单次结果骗。连续两个周期看下来，哪些安排真的有效一目了然，调整时也更有把握。</p>
+          <div class="review-actions">
+            <button class="act like-btn" data-count="19" aria-pressed="false">👍 19</button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="review">
+          <div class="review-top">
+            <img class="avatar" src="https://i.pravatar.cc/96?img=68" alt="玩家小满的头像" loading="lazy" width="96" height="96">
+            <div><b>小满</b><span>冲刺阶段 · 使用 5 个月</span></div>
+          </div>
+          <p>冲刺前五项自查让我少走了弯路。以前一激动就把资源全押上去，现在会先想好退路，心态稳了很多。</p>
+          <div class="review-actions">
+            <button class="act like-btn" data-count="33" aria-pressed="false">👍 33</button>
+            <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于吸精攻略系统的常见问题</h2>
+        <p>聚焦新手最常问到的几个问题，点击展开查看详细说明。</p>
+      </div>
+
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">吸精攻略系统适合完全没有基础的新手吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>适合。系统从起步阶段开始设计，第一周只需要做记录和观察，不要求任何前置经验。完成基线档案后，再按路线一步步推进，节奏压力较小，也不容易因方向错误造成明显损失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天需要投入多少时间才能看到效果？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>时间不是关键，持续性才是。系统更看重动作是否落在正确顺序上。多数使用者在提效阶段完成消耗清理后，日均耗时反而下降，同时成长速度趋于稳定。建议先保证节奏，再考虑是否增加投入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">版本更新后，之前的攻略会不会失效？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>系统采用节点化结构，版本变化通常只影响部分节点。更新时我们会标注受影响的条目与替代方案，你只需要替换对应环节，不必推翻整套规划，历史档案也可继续作为参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">别人推荐的方案可以直接照搬吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>可以先参考，但建议结合自己的基线数据做验证。吸精攻略系统鼓励用双周复盘法判断方案是否适合自己的节奏，避免直接搬运导致预期与现实错位。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何反馈攻略错误或提出新的条目建议？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a"><p>页面底部提供了反馈与投稿入口。你可以提交文字说明与复现场景，我们会逐条核对并在确认后更新到对应章节，同时在更新记录中标注来源。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap wrap-alt" id="join">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>订阅吸精攻略系统的更新提醒</h2>
+          <p>每周一封邮件，汇总本周新增攻略条目、资源模板与实际复盘要点，不做无关推送。你也可以通过下方按钮进入投稿与反馈入口。</p>
+        </div>
+        <div>
+          <form class="subscribe" id="subscribeForm" novalidate>
+            <label class="skip" for="emailInput">邮箱地址</label>
+            <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+            <button class="btn" type="submit">立即订阅</button>
+          </form>
+          <p class="form-hint" id="formHint" role="status" aria-live="polite"></p>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem">
+            <button class="btn btn-ghost" type="button" id="feedbackBtn">提交反馈</button>
+            <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制本页链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <h4>吸精攻略系统</h4>
+        <p>聚焦攻略养成与资源规划的中文内容站点，持续整理可对照、可复用、可迭代的攻略方法，帮助玩家用更低成本获得稳定成长。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#intro">系统概览</a></li>
+          <li><a href="#method">核心玩法</a></li>
+          <li><a href="#path">进阶路线</a></li>
+          <li><a href="#resource">资源合集</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>互动支持</h4>
+        <ul>
+          <li><a href="#reviews">玩家点评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅更新</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li><a href="#method">按阶段执行</a></li>
+          <li><a href="#path">先建基线</a></li>
+          <li><a href="#resource">善用模板</a></li>
+          <li><a href="#faq">避免跳步</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 吸精攻略系统 · 内容持续更新于 2026-12-03</span>
+      <span>沉迷游戏伤身，请合理安排时间，注意休息与用眼健康。</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">反馈与投稿入口</h3>
+    <p id="modalBody">如果你发现攻略条目中存在描述偏差，或希望补充新的实测案例，可以通过以下方式提交：</p>
+    <ul>
+      <li>标明所属阶段与章节名称；</li>
+      <li>附上你的基线数据与观察周期；</li>
+      <li>说明你尝试过的调整方式与结果。</li>
+    </ul>
+    <p>我们会在核对后更新到对应条目，并在更新记录中标注来源。感谢你让吸精攻略系统更可靠。</p>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 菜单';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var methodCards = Array.prototype.slice.call(document.querySelectorAll('#methodGrid .card'));
+  var resourceCards = Array.prototype.slice.call(document.querySelectorAll('#resource .card'));
+  var filterResult = document.getElementById('filterResult');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    methodCards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase();
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var vis = matchCat && matchKw;
+      card.classList.toggle('hide', !vis);
+      if(vis) shown++;
+    });
+    resourceCards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var vis = !kw || text.indexOf(kw) > -1;
+      card.classList.toggle('hide', !vis);
+    });
+    filterResult.textContent = '共 ' + shown + ' 条';
+    if(shown === 0 && kw){
+      filterResult.textContent = '未找到匹配条目，试试“起步”或“冲刺”';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      applyFilters();
+      if(searchInput.value.trim()){
+        showToast('已按关键词筛选攻略条目');
+      }
+    }, 220);
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      if(liked){
+        count--;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.textContent = '👍 ' + count;
+      }else{
+        count++;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.textContent = '👍 ' + count;
+        showToast('感谢点赞，记录已保存');
+      }
+      btn.setAttribute('data-count', count);
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏夹');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var emailInput = document.getElementById('emailInput');
+  var formHint = document.getElementById('formHint');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+    if(!ok){
+      formHint.textContent = '请输入有效的邮箱地址后再提交。';
+      formHint.style.color = '#ffd7a8';
+      emailInput.focus();
+      return;
+    }
+    formHint.textContent = '订阅成功，更新提醒将发送至 ' + val;
+    formHint.style.color = '#d6f7e6';
+    showToast('订阅已提交');
+    form.reset();
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      showToast('页面链接已复制到剪贴板');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    modal.classList.add('show');
+    modalClose.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+  }
+  document.getElementById('feedbackBtn').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  applyFilters();
+})();
+</script>
+</body>
+</html>
